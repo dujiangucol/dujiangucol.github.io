@@ -1,14 +1,16 @@
 :root {
-  --paper: #f8f6f1;
+  --paper: #fbfbfd;
   --surface: #ffffff;
-  --surface-soft: #eef3f0;
-  --ink: #21302f;
-  --muted: #687977;
-  --line: #d9e2dd;
-  --sage: #8aa79a;
-  --blue: #6d8fb3;
-  --clay: #c4a484;
-  --deep: #314642;
+  --surface-soft: #f3f7fb;
+  --ink: #172033;
+  --muted: #677083;
+  --line: rgba(89, 104, 130, 0.16);
+  --mint: #83d6bf;
+  --sky: #8bb8ff;
+  --lilac: #b7a7ff;
+  --peach: #f2c6a0;
+  --rose: #edb4c8;
+  --deep: #26364d;
   --max: 1120px;
 }
 
@@ -24,9 +26,11 @@ body {
   margin: 0;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background:
-    radial-gradient(circle at 16% 10%, rgba(138, 167, 154, 0.22), transparent 30%),
-    radial-gradient(circle at 84% 0%, rgba(109, 143, 179, 0.20), transparent 28%),
-    linear-gradient(180deg, #fbfaf6 0%, var(--paper) 48%, #eef3f0 100%);
+    radial-gradient(circle at 10% 8%, rgba(139, 184, 255, 0.30), transparent 28%),
+    radial-gradient(circle at 78% 4%, rgba(183, 167, 255, 0.26), transparent 30%),
+    radial-gradient(circle at 72% 58%, rgba(131, 214, 191, 0.20), transparent 28%),
+    radial-gradient(circle at 18% 86%, rgba(242, 198, 160, 0.20), transparent 26%),
+    linear-gradient(180deg, #ffffff 0%, var(--paper) 44%, #f5f8fc 100%);
   color: var(--ink);
 }
 
@@ -83,7 +87,7 @@ a {
 
 .eyebrow {
   margin: 0 0 14px;
-  color: #58756b;
+  color: #61709a;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -136,10 +140,14 @@ h3 {
 .work-list article,
 .skills div,
 .background-grid div {
-  border: 1px solid rgba(49, 70, 66, 0.11);
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow: 0 20px 70px rgba(56, 76, 72, 0.10);
-  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.56)),
+    rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 24px 80px rgba(95, 111, 139, 0.13),
+    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(22px);
 }
 
 .hero-strip div {
@@ -152,7 +160,7 @@ h3 {
 .background-grid span {
   display: block;
   margin-bottom: 9px;
-  color: #6d8a80;
+  color: #65739f;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -194,9 +202,48 @@ h3 {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #e6eee9;
-  color: #4f6d63;
+  background: linear-gradient(145deg, #eef5ff, #f6efff);
+  color: #5369a6;
   font-weight: 800;
+}
+
+.work-list article:nth-child(1) {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(236, 244, 255, 0.68)),
+    rgba(255, 255, 255, 0.72);
+}
+
+.work-list article:nth-child(2) {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(236, 250, 244, 0.72)),
+    rgba(255, 255, 255, 0.72);
+}
+
+.work-list article:nth-child(3) {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(246, 239, 255, 0.72)),
+    rgba(255, 255, 255, 0.72);
+}
+
+.work-list article:nth-child(4) {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(255, 244, 233, 0.72)),
+    rgba(255, 255, 255, 0.72);
+}
+
+.work-list article:nth-child(2) .work-index {
+  background: linear-gradient(145deg, #edfdf7, #eff8f4);
+  color: #4d7d6f;
+}
+
+.work-list article:nth-child(3) .work-index {
+  background: linear-gradient(145deg, #f5f0ff, #fbf4ff);
+  color: #7665b4;
+}
+
+.work-list article:nth-child(4) .work-index {
+  background: linear-gradient(145deg, #fff2e8, #fff7ef);
+  color: #a36d42;
 }
 
 .work-list p,
@@ -231,10 +278,18 @@ ul {
 .decision-flow div {
   padding: 16px 18px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #ffffff, #eaf1ed);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(238, 245, 255, 0.76));
   border: 1px solid var(--line);
   color: var(--deep);
   font-weight: 800;
+}
+
+.decision-flow div:nth-child(2n) {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 237, 255, 0.78));
+}
+
+.decision-flow div:nth-child(3n) {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(235, 250, 243, 0.78));
 }
 
 .skills {
@@ -247,6 +302,34 @@ ul {
   min-height: 150px;
   padding: 22px;
   border-radius: 18px;
+}
+
+.skills div:nth-child(1),
+.background-grid div:nth-child(1) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(236, 244, 255, 0.70));
+}
+
+.skills div:nth-child(2),
+.background-grid div:nth-child(2) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(245, 240, 255, 0.70));
+}
+
+.skills div:nth-child(3),
+.background-grid div:nth-child(3) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(236, 250, 244, 0.70));
+}
+
+.skills div:nth-child(4),
+.background-grid div:nth-child(4) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(255, 243, 232, 0.70));
+}
+
+.skills div:nth-child(5) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(236, 248, 255, 0.70));
+}
+
+.skills div:nth-child(6) {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(255, 241, 247, 0.70));
 }
 
 .background {
@@ -298,7 +381,7 @@ ul {
   padding: 0 16px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: var(--surface);
+  background: linear-gradient(145deg, #ffffff, #eef5ff);
   color: var(--deep);
   font-size: 14px;
   font-weight: 800;

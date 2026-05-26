@@ -33,7 +33,7 @@ function draw() {
     const below = points[index + columns];
     [next, below].forEach((target) => {
       if (!target) return;
-      ctx.strokeStyle = "rgba(88, 117, 107, 0.12)";
+      ctx.strokeStyle = "rgba(109, 143, 179, 0.12)";
       ctx.beginPath();
       ctx.moveTo(point.x, point.y);
       ctx.lineTo(target.x, target.y);
@@ -43,7 +43,13 @@ function draw() {
 
   points.forEach((point, index) => {
     const isAccent = index % 7 === 0;
-    ctx.fillStyle = isAccent ? "rgba(109, 143, 179, 0.34)" : "rgba(138, 167, 154, 0.24)";
+    const palette = [
+      "rgba(139, 184, 255, 0.34)",
+      "rgba(183, 167, 255, 0.30)",
+      "rgba(131, 214, 191, 0.28)",
+      "rgba(242, 198, 160, 0.26)",
+    ];
+    ctx.fillStyle = isAccent ? palette[index % palette.length] : "rgba(103, 112, 131, 0.16)";
     ctx.beginPath();
     ctx.arc(point.x, point.y, isAccent ? 3.2 : 2.1, 0, Math.PI * 2);
     ctx.fill();
